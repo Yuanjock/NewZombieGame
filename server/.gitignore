@@ -1,0 +1,56 @@
+# ============================================================
+# .NET 服务端 .gitignore（NewZoobeServer）
+# ============================================================
+
+# ---------- 编译产物 ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+[Oo]ut/
+
+# ---------- IDE / 编辑器缓存 ----------
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.suo
+*.user
+*.userprefs
+*.csproj.user
+*.DotSettings.user
+
+# ---------- NuGet / 包 ----------
+*.nupkg
+*.snupkg
+packages/
+
+# ---------- 测试结果 ----------
+[Tt]est[Rr]esults/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+*.tmp
+*.cache
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# ---------- 运行期数据（账号文件不在仓库内，见 README） ----------
+data.txt
+*.data.txt
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini

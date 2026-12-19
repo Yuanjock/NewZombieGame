@@ -1,0 +1,5 @@
+syntax = "proto3";
+message GetAllHeroDataResponseMsg
+{
+	repeated int32 data = 1;
+}

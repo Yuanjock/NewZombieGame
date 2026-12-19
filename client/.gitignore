@@ -1,0 +1,91 @@
+# ============================================================
+# Unity 客户端 .gitignore（NewZoobeGame）
+# 说明：
+#   - Library / Temp / Logs / obj 等为 Unity 自动生成，不提交；
+#   - Assets 下的 .meta 必须提交；
+#   - Proto/Csharp 与 Assets/Scripts/NetMode/Msg 为 protobuf 生成代码，需要提交；
+#   - 为控制仓库体积，忽略了部分未被项目引用的第三方示例资源（见文件末尾）。
+# ============================================================
+
+# ---------- Unity 自动生成目录 ----------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Ee]xported[Oo]bj/
+
+# ---------- IDE / 编辑器缓存 ----------
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.suo
+*.user
+*.userprefs
+*.csproj.user
+*.DotSettings.user
+*.tmp
+
+# ---------- Unity 自动生成的解决方案/工程文件 ----------
+*.csproj
+*.unityproj
+*.sln
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# 上述文件对应的 Unity meta
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ---------- JetBrains Rider 自动生成 ----------
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/[Jj]et[Bb]rains*
+
+# ---------- 构建产物 ----------
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# ---------- 崩溃/诊断文件 ----------
+sysinfo.txt
+*.stackdump
+
+# ---------- Addressables / StreamingAssets 生成内容 ----------
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ---------- 系统 / 临时文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# ============================================================
+# 代码仓库：只提交代码 / 配置 / 场景，不提交美术、音频、UI 预制体等资源。
+# 本地完整 Unity 工程仍保留全部资源；克隆仓库后需从原始工程补齐资源才能运行。
+# ============================================================
+/Assets/ArtRes/
+/Assets/AudioPre/
+/Assets/UIPre/
+/Assets/RolePreAndAnimation/
+/Assets/ABPackge/
+/Assets/Resources/

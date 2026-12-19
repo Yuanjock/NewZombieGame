@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Lua
+  m_EditorClassIdentifier: 
+  m_GroupName: Lua
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 49740a28ea7660c44bde0b66e2906bb0
+  m_SerializeEntries:
+  - m_GUID: 0972be6ac4d840b41a80bd5745b2b0ae
+    m_Address: TestPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18bc835cb2bf42c4fbb1cf7c7a959ccf
+    m_Address: TipPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ffc18484110c9d419fdaeb27a7151a4
+    m_Address: SelectHeroPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 414c77dacf1f1c741b0ca98713d6fa00
+    m_Address: BattlePanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43611290d87e9754aa13c5c57a561e99
+    m_Address: RegisterPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bab505697ccde545ba751f84cfe656e
+    m_Address: MenuPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6428347f645e204468f53cbd7e9fda1f
+    m_Address: TestPanelCrtl2.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 782b36299281bcd4cb6bb547cfbc5edd
+    m_Address: OverPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92c7569d9224f3540a83f9294ef4428a
+    m_Address: LuaUIMgr.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a08a2727f28fd1c409651b36e735ee6a
+    m_Address: Main.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0d08c3552665f0428ba63c3767e1149
+    m_Address: BaseCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d65b0e637fe5f4b4f892b1cda3c6bb3b
+    m_Address: SettingPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffb1ccdd06ad0d34e93c4f52b9c3583d
+    m_Address: LoginPanelCrtl.lua
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Lua
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: d683be6ed2c90f34abeb2839973ae11f, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 3591e3f6c3690ad4ebc5b45b000d7250, type: 2}
+    - {fileID: 11400000, guid: 1320a026fb5b32644a296e961703fd28, type: 2}

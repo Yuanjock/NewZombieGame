@@ -1,0 +1,8 @@
+syntax = "proto3";
+message ChangePlayerMoneyMsg
+{
+	string account = 1;
+	int32 newmoney = 2;
+	int32 oldmoney = 3;
+	int32 code = 4;
+}

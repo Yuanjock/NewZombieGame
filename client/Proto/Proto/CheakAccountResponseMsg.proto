@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+message CheakAccountResponseMsg
+{
+	int32 code = 1;
+}

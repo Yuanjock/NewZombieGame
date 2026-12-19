@@ -1,0 +1,22 @@
+﻿
+
+<linker>
+
+	<assembly fullname="Assembly-CSharp">
+	    <type fullname="EventType" preserve="all"/>
+		<type fullname="IEventInfo" preserve="all"/>
+		<type fullname="EventCenter" preserve="all"/>
+		<type fullname="NetMgr" preserve="all"/>
+		<type fullname="MsgType" preserve="all"/>
+		<type fullname="NetMsgTool" preserve="all"/>
+		<type fullname="UIMgr" preserve="all"/>
+		<type fullname="Tutorial.BaseClass" preserve="all"/>
+		<type fullname="Tutorial.TestEnum" preserve="all"/>
+		<type fullname="Tutorial.DerivedClass" preserve="all"/>
+		<type fullname="Tutorial.ICalc" preserve="all"/>
+		<type fullname="Tutorial.DerivedClassExtensions" preserve="all"/>
+		<type fullname="Tutorial.DerivedClass+TestEnumInner" preserve="all"/>
+		
+	</assembly>
+
+</linker>

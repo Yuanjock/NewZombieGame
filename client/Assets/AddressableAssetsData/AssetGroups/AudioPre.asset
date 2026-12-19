@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AudioPre
+  m_EditorClassIdentifier: 
+  m_GroupName: AudioPre
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 655aa4580e3e8494481399360db43f06
+  m_SerializeEntries:
+  - m_GUID: 32f9fe312d5c38148b71afc2e7a892f2
+    m_Address: MusicAudio
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Audio
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4faa4e0f2eebcb146bf583c2403a2849
+    m_Address: SoundAudio
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Audio
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: d683be6ed2c90f34abeb2839973ae11f, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 3971231a9d20cad4c984e5e63aa5a920, type: 2}
+    - {fileID: 11400000, guid: 039b034caf74ede47be29e517863fb47, type: 2}

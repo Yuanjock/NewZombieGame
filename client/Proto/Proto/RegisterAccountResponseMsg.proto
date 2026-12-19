@@ -1,0 +1,4 @@
+syntax = "proto3";
+message RegisterAccountResponseMsg{
+	int32 code = 1;
+}
